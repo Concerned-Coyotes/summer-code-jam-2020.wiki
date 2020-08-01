@@ -1,0 +1,1 @@
+1) Switch background daily? Or let user choose? Cycle through backgrounds?
